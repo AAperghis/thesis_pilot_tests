@@ -1,0 +1,28 @@
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+logs
+runs
+dump
+data
+
+# Latex
+# ignore everything in latex_out (all levels)
+latex_out
+
+# MLFlow
+mlflow.db
+mlruns
+
+# Ruff
+.ruff_cache
+
